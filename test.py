@@ -1,8 +1,3 @@
-
-
-
-
-
 full_name= input("Please enter your first name and last name")
 space=full_name.find(" ")
 first_name=full_name[:space]
