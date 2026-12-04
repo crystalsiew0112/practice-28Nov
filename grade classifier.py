@@ -1,12 +1,10 @@
-# Ask user to input multiple scores
+## Grade Classifier
 scores = input("Please key in scores (e.g. 90,80,75,60): ")
 
 
-
-# Create an empty list to store grades
 grades = []
 
-# Iterate through each score
+# To loop
 for score in scores:
     score = float(score)
 
@@ -21,6 +19,6 @@ for score in scores:
     else:
         grades.append("F")
 
-# Print each student's score and grade
+
 for i in range(len(scores)):
     print(f"Score: {float(scores[i]):.1f} | Grade: {grades[i]}")
